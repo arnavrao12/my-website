@@ -25,4 +25,55 @@
         .report-entry:last-child { margin-bottom: 0; }
         .report-entry:hover { transform: translateY(-3px); border-color: #c7d2fe; box-shadow: 0 10px 25px rgba(0,0,0,0.03); }
         .report-meta { font-size: 0.8rem; font-weight: 600; color: var(--accent-solid); text-transform: uppercase; letter-spacing: 0.8px; margin-bottom: 12px; }
-        .report-title { font-size: 1.8rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 18px; display:
+        .report-title { font-size: 1.8rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 18px; display: block; color: var(--text-main); text-decoration: none; line-height: 1.3; transition: color 0.2s ease; }
+        .report-title:hover { color: var(--accent-solid); }
+        .report-description { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 30px; line-height: 1.6; font-weight: 400; }
+        .read-link { display: inline-block; padding: 12px 24px; background: var(--bg); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main); font-weight: 600; text-decoration: none; transition: all 0.2s; font-size: 0.95rem; }
+        .read-link:hover { background: #fff; border-color: #c7d2fe; color: var(--accent-solid); transform: translateY(-2px); }
+
+        @media (max-width: 768px) {
+            nav { padding: 10px 10px; }
+            nav a { margin: 5px 8px; font-size: 0.7rem; }
+            main { padding: 40px 20px; text-align: center; }
+            h1 { font-size: 2.5rem; margin-bottom: 30px; }
+            .report-entry { padding: 30px 20px; text-align: left; }
+            .report-title { font-size: 1.4rem; }
+            .report-description { font-size: 0.95rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="reports.html" class="active">Reports</a>
+        <a href="popular-writing.html">Popular Writing</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <main>
+        <h1>Reports</h1>
+
+        <article class="report-entry">
+            <div class="report-meta">Open Markets Institute • November 2026</div>
+            <a href="https://static1.squarespace.com/static/5e449c8c3ef68d752f3e70dc/t/6ae505a2ed61a3612e3c887b/1793394082634/Right+of+Way-Rao-OMI-November2026-WEB.pdf" target="_blank" class="report-title">Right of Way: A Blueprint for Stopping Big Tech’s AI Takeover of Our Streets and Cities</a>
+            <p class="report-description">A report that warns that without urgent competition policy and economic regulation, Big Tech giants like Google and Amazon are poised to monopolize the emerging robotaxi "stack"—threatening to degrade public transit, worsen congestion, drive up discriminatory fares, and hollow out U.S. auto manufacturing. It outlines a federal, state, and local blueprint grounded in traditional antimonopoly and utility-style tools—including structural separations, equal-access and interoperability mandates, public mapping alternatives, and fair local pricing and licensing rules—to ensure autonomous vehicles serve the public interest.</p>
+            <a href="https://static1.squarespace.com/static/5e449c8c3ef68d752f3e70dc/t/6ae505a2ed61a3612e3c887b/1793394082634/Right+of+Way-Rao-OMI-November2026-WEB.pdf" target="_blank" class="read-link">Read Full Report →</a>
+        </article>
+        
+        <article class="report-entry">
+            <div class="report-meta">Open Markets Institute • July 2026</div>
+            <a href="https://static1.squarespace.com/static/5e449c8c3ef68d752f3e70dc/t/6a6783f2e599ed7f80af87d9/1785168882519/Industry+Spotlight_Container+Shipping+Industry_0726_WEB.pdf" target="_blank" class="report-title">Industry Spotlight: Creating a Publicly Accountable Ocean Supply Chain</a>
+            <p class="report-description">A report that explores how deregulation and consolidation have transformed container shipping into an industry defined by concentrated market power and fragile supply chains. It details how a small number of foreign carriers use vessel-sharing alliances to coordinate capacity and exploit shippers through abusive practices. The paper outlines a new industrial policy strategy to restore public accountability by increasing regulatory oversight, enforcing nondiscrimination, and rebuilding domestic shipping capacity.</p>
+            <a href="https://static1.squarespace.com/static/5e449c8c3ef68d752f3e70dc/t/6a6783f2e599ed7f80af87d9/1785168882519/Industry+Spotlight_Container+Shipping+Industry_0726_WEB.pdf" target="_blank" class="read-link">Read Full Report →</a>
+        </article>
+
+        <article class="report-entry">
+            <div class="report-meta">Open Markets Institute • May 2025</div>
+            <a href="https://www.openmarketsinstitute.org/publications/charting-a-new-course-steering-us-maritime-policy-towards-security-and-prosperity" target="_blank" class="report-title">Charting a New Course: Steering the U.S. Maritime Industry Towards Security and Prosperity</a>
+            <p class="report-description">A report that warns that decades of deregulation and offshoring have left the U.S. dangerously dependent on foreign-controlled ocean shipping, calling for urgent policy reforms to rebuild domestic maritime strength, protect national security, and stabilize the economy.</p>
+            <a href="https://www.openmarketsinstitute.org/publications/charting-a-new-course-steering-us-maritime-policy-towards-security-and-prosperity" target="_blank" class="read-link">Read Full Report →</a>
+        </article>
+
+    </main>
+</body>
+</html>
