@@ -28,10 +28,11 @@
         .writing-title { font-size: 1.2rem; font-weight: 600; color: var(--text-main); text-decoration: none; letter-spacing: -0.01em; line-height: 1.4; transition: color 0.2s ease; }
         .writing-title:hover { color: var(--accent-solid); }
         
-        /* Specific Tags for Research, Podcasts, and Co-written pieces */
+        /* Specific Tags for Research, Podcasts, Co-written pieces, and Webinars */
         .research-tag { display: inline-block; background: #c7d2fe; color: var(--text-main); padding: 4px 10px; border-radius: 6px; font-size: 0.7rem; margin-top: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
         .podcast-tag { display: inline-block; background: #a7f3d0; color: #064e3b; padding: 4px 10px; border-radius: 6px; font-size: 0.7rem; margin-top: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
         .cowritten-tag { display: inline-block; background: #fde68a; color: #78350f; padding: 4px 10px; border-radius: 6px; font-size: 0.7rem; margin-top: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+        .webinar-tag { display: inline-block; background: #bae6fd; color: #0c4a6e; padding: 4px 10px; border-radius: 6px; font-size: 0.7rem; margin-top: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
 
         @media (max-width: 768px) {
             nav { padding: 10px 10px; }
@@ -55,7 +56,12 @@
         <h1>Popular Writing</h1>
         <div class="writing-grid">
             
-            <!-- New Capitol Forum Entry -->
+            <!-- New Webinar Entry -->
+            <article class="writing-entry">
+                <div class="writing-meta">Minnesota Farmers Union<br>Dec 2026<br><span class="webinar-tag">Webinar</span></div>
+                <a href="https://www.youtube.com/watch?v=LMCRVwGNNoQ" target="_blank" class="writing-title">On the Wrong Track: The Union Pacific-Norfolk Southern Merger</a>
+            </article>
+
             <article class="writing-entry">
                 <div class="writing-meta">The Capitol Forum<br>Dec 2026</div>
                 <a href="https://thecapitolforum.com/the-forum/the-forum-newsletter-december-5-2026/google-and-amazon-are-coming-for-our-roads/" target="_blank" class="writing-title">Google and Amazon are Coming for Our Roads</a>
